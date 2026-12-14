@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-fundo text-texto;
+  font-feature-settings: 'tnum' 1;
+}
+
+/* Numero em tabela alinha melhor com largura fixa de digito. */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* O campo de data do Chrome nasce com o icone claro demais no tema escuro. */
+input[type='date']::-webkit-calendar-picker-indicator {
+  filter: invert(0.7);
+}

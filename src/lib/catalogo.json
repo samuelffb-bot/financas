@@ -1,0 +1,37 @@
+{
+  "_leia": "Catalogo de formas e categorias. Fonte UNICA: o app (TS) e o importador (JS) leem este mesmo arquivo, e o db.ts o semeia no banco. Duplicar esta lista em codigo criaria dois donos da mesma verdade.",
+  "formas": [
+    { "codigo": "Int",    "nome": "Inter",             "tipo": "conta",   "ordem": 1 },
+    { "codigo": "BB",     "nome": "BB"           ,   "tipo": "conta",   "ordem": 2 },
+    { "codigo": "Pic",    "nome": "PicPay",            "tipo": "conta",   "ordem": 3 },
+    { "codigo": "Din",    "nome": "Carteira",          "tipo": "conta",   "ordem": 4 },
+    { "codigo": "Bh",     "nome": "BH Bus",            "tipo": "conta",   "ordem": 5 },
+    { "codigo": "CDB",    "nome": "Inv Inter",         "tipo": "conta",   "ordem": 6 },
+    { "codigo": "Aça",    "nome": "Ações",             "tipo": "conta",   "ordem": 7 },
+    { "codigo": "Cre",    "nome": "Crédito",           "tipo": "cartao",  "ordem": 8 },
+    { "codigo": "Conj",   "nome": "Cartão conjunto",   "tipo": "cartao",  "ordem": 9, "ativa": false },
+    { "codigo": "Rac",    "nome": "Rachado",           "tipo": "virtual", "ordem": 10 },
+    { "codigo": "Div",    "nome": "Pago por outra pessoa", "tipo": "virtual", "ordem": 11 },
+    { "codigo": "Inicio", "nome": "Saldo de abertura", "tipo": "virtual", "ordem": 12 }
+  ],
+  "categorias": [
+    { "codigo": "Aulas",  "nome": "Aulas",             "ordem": 1 },
+    { "codigo": "Cont",   "nome": "Contas fixas",      "ordem": 2 },
+    { "codigo": "Sup",    "nome": "Supermercado",      "ordem": 3 },
+    { "codigo": "Ale",    "nome": "Aleatórios",        "ordem": 4 },
+    { "codigo": "Ost",    "nome": "Ostentação",        "ordem": 5 },
+    { "codigo": "Esp",    "nome": "Esporte",           "ordem": 6 },
+    { "codigo": "Via",    "nome": "Viagem",            "ordem": 7 },
+    { "codigo": "Cas",    "nome": "Casamento",         "ordem": 8 },
+    { "codigo": "Dev",    "nome": "Crédito a alguém",  "ordem": 9 },
+    { "codigo": "PagDev", "nome": "Devedor me pagou",  "ordem": 10 },
+    { "codigo": "Div",    "nome": "Paguei o que devia", "ordem": 11 },
+    { "codigo": "Rac",    "nome": "Rachado",           "ordem": 12 },
+    { "codigo": "Trans",  "nome": "Transferência",     "ordem": 13 },
+    { "codigo": "Rend",   "nome": "Rendimentos",       "ordem": 14 },
+    { "codigo": "Trab",   "nome": "Trabalho",          "ordem": 15 },
+    { "codigo": "Cof",    "nome": "Cofrinho",          "ordem": 16 },
+    { "codigo": "Inicio", "nome": "Abertura",          "ordem": 17 },
+    { "codigo": "Fat",    "nome": "Pagamento de fatura", "ordem": 18 }
+  ]
+}

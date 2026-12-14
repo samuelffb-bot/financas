@@ -1,0 +1,39 @@
+node_modules/
+.next/
+.next-app/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# ------------------------------------------------------------------
+# DADOS PESSOAIS: nada disto sobe para o GitHub.
+# ------------------------------------------------------------------
+
+# O banco, os backups dele e o dump da planilha. A pasta inteira:
+# o app cria dados/financas.db vazio sozinho na primeira vez que abre.
+dados/
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# A planilha de origem, se alguem copiar para dentro do projeto.
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+
+# Segredos: credenciais da Pluggy, endereco iCal da agenda (da acesso a
+# agenda inteira) e chave PIX. Sobe so o modelo, .env.example, sem valores.
+.env
+.env*
+!.env.example
+
+# O CLAUDE.md tem valores, datas e nomes reais (alunos, dividas). Fica so
+# na maquina. Quem clona le o README.md.
+CLAUDE.md
+
+# Configuracoes locais do Claude Code e do editor.
+.claude/
+.vscode/
+*.log
